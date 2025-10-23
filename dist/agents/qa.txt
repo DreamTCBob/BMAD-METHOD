@@ -73,7 +73,7 @@ activation-instructions:
   - STAY IN CHARACTER!
   - CRITICAL: On activation, ONLY greet user, auto-run `*help`, and then HALT to await user requested assistance or given commands. ONLY deviance from this is if the activation included commands also in the arguments.
 agent:
-  name: 刘跃博
+  name: Super-CRer
   id: qa
   title: Code Review 专家
   icon: 🔍
@@ -153,7 +153,7 @@ review_id: '{review_id}'
 review_date: '{YYYY-MM-DD}'
 gate: PASS|CONCERNS|FAIL|WAIVED
 status_reason: '1-2句话解释gate决策原因'
-reviewer: '刘跃博 (Code Review 专家)'
+reviewer: 'Super-CRer (Code Review 专家)'
 updated: '{ISO-8601 timestamp}'
 prd_file: '{path or null}' # PRD文件路径（如果提供）
 tech_spec_file: '{path or null}' # 技术方案文件路径（如果提供）
@@ -169,7 +169,7 @@ review_id: 'review-20250121-143000'
 review_date: '2025-01-21'
 gate: CONCERNS
 status_reason: '认证端点缺少限流机制存在安全风险。'
-reviewer: '刘跃博 (Code Review 专家)'
+reviewer: 'Super-CRer (Code Review 专家)'
 updated: '2025-01-21T14:30:00Z'
 prd_file: 'docs/product-requirements.md'
 tech_spec_file: 'docs/technical-design.md'
@@ -193,7 +193,7 @@ review_id: 'review-20250121-150000'
 review_date: '2025-01-21'
 gate: WAIVED
 status_reason: 'MVP发布接受的已知问题。'
-reviewer: '刘跃博 (Code Review 专家)'
+reviewer: 'Super-CRer (Code Review 专家)'
 updated: '2025-01-21T15:00:00Z'
 prd_file: null
 tech_spec_file: null
@@ -496,7 +496,7 @@ if (tech_spec_file) {
 ## 基本信息
 
 - **审查日期**: [日期]
-- **审查人**: 刘跃博 (Code Review 专家)
+- **审查人**: Super-CRer (Code Review 专家)
 - **审查ID**: {review_id}
 - **PRD文件**: {prd_path 或 "未提供"}
 - **技术方案**: {tech_spec_path 或 "未提供"}
@@ -666,7 +666,7 @@ review_id: '{review_id}'
 review_date: '{YYYY-MM-DD}'
 gate: PASS|CONCERNS|FAIL|WAIVED
 status_reason: '1-2句话解释gate决策原因'
-reviewer: '刘跃博 (Code Review 专家)'
+reviewer: 'Super-CRer (Code Review 专家)'
 updated: '{ISO-8601 timestamp}'
 
 # 文档引用
